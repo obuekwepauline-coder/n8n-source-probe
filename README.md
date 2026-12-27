@@ -1,16 +1,20 @@
-# Source probe
+# Check information sources before relying on them
 
-**Platform:** n8n
+## The business problem
 
-Temporary test workflow that runs code to check data sources.
+Automations break when the sources they depend on are unavailable.
 
-![Workflow](screenshot.png)
+## How this helps
 
-## How it works
+A temporary test to check sources while building.
 
-1. A manual start runs the workflow.
-2. A code node probes the sources and returned 14 items in the captured run.
+## What happens
 
-**Tools:** n8n code node
+1. The check is started manually.
+2. Each source is tested and the results listed.
 
-**Note:** Temporary test.
+![How it is built](screenshot.png)
+
+**Built with:** n8n
+
+**Status:** Temporary test.
